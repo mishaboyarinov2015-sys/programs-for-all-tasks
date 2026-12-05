@@ -1,0 +1,247 @@
+(function () {
+  var root = document.documentElement;
+  var toggle = document.getElementById("themeToggle");
+  var STORAGE_KEY = "nushnieprogrammi-theme";
+
+  function applyTheme(theme) {
+    root.setAttribute("data-theme", theme);
+    if (toggle) {
+      toggle.setAttribute("aria-label", theme === "dark" ? "Включить светлую тему" : "Включить тёмную тему");
+      toggle.setAttribute("title", theme === "dark" ? "Светлая тема" : "Тёмная тема");
+    }
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+  applyTheme(saved === "light" || saved === "dark" ? saved : "dark");
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+      try { localStorage.setItem(STORAGE_KEY, next); } catch (e) {}
+    });
+  }
+
+  var search = document.getElementById("search");
+  var empty = document.getElementById("empty");
+
+  function normalize(value) {
+    return (value || "").toLowerCase().replace(/ё/g, "е").trim();
+  }
+
+  if (search) {
+    search.addEventListener("input", function () {
+      var query = normalize(search.value);
+      var visible = 0;
+      var all = document.querySelectorAll("#grid .card");
+
+      Array.prototype.forEach.call(all, function (card) {
+        var haystack = normalize(card.getAttribute("data-search") + " " + card.textContent);
+        var match = query === "" || haystack.indexOf(query) !== -1;
+        card.hidden = !match;
+        if (match) visible++;
+      });
+
+      if (empty) empty.hidden = visible !== 0;
+    });
+  }
+
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 4200);
+  }
+
+  var heavyLink = document.querySelector("[data-heavy]");
+  var modal = document.getElementById("heavyModal");
+  var heavyConfirm = document.getElementById("heavyConfirm");
+  var lastFocus = null;
+
+  function openModal() {
+    if (!modal) return;
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("modal-open");
+    if (heavyConfirm) heavyConfirm.focus();
+  }
+
+  function closeModal() {
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove("modal-open");
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  if (heavyLink && modal) {
+    heavyLink.addEventListener("click", function (event) {
+      event.preventDefault();
+      openModal();
+    });
+
+    Array.prototype.forEach.call(modal.querySelectorAll("[data-close]"), function (el) {
+      el.addEventListener("click", closeModal);
+    });
+
+    if (heavyConfirm) {
+      heavyConfirm.addEventListener("click", function (event) {
+        var href = heavyConfirm.getAttribute("href");
+        closeModal();
+
+        if (location.protocol === "file:") {
+          showToast("Загрузка началась — не закрывай вкладку до конца.");
+          return;
+        }
+
+        event.preventDefault();
+        fetch(href, { method: "HEAD" })
+          .then(function (response) {
+            if (response.ok) {
+              window.location.href = href;
+              showToast("Загрузка началась — не закрывай вкладку до конца.");
+            } else {
+              showToast("Архив на 2,85 ГБ пока не загружен на сайт — добавим ссылку позже.");
+            }
+          })
+          .catch(function () {
+            showToast("Не удалось начать загрузку. Попробуй позже.");
+          });
+      });
+    }
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeModal();
+    });
+  }
+
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var revealItems = document.querySelectorAll(".hero > *, .catalog-head, .card, .how h2, .step");
+
+  function settle(el) {
+    el.classList.remove("reveal");
+    el.classList.remove("in");
+    el.style.removeProperty("--d");
+  }
+
+  if (!reduceMotion) {
+    Array.prototype.forEach.call(revealItems, function (el, index) {
+      el.classList.add("reveal");
+      el.style.setProperty("--d", Math.min(index, 8) * 55 + "ms");
+    });
+
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("in");
+          observer.unobserve(entry.target);
+          setTimeout(function () { settle(entry.target); }, 1500);
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+
+      Array.prototype.forEach.call(revealItems, function (el) { observer.observe(el); });
+
+      setTimeout(function () {
+        Array.prototype.forEach.call(revealItems, function (el) { el.classList.add("in"); });
+      }, 2500);
+    } else {
+      Array.prototype.forEach.call(revealItems, function (el) { el.classList.add("in"); });
+    }
+  }
+
+  if (!reduceMotion) {
+    Array.prototype.forEach.call(document.querySelectorAll(".card"), function (card) {
+      card.addEventListener("mousemove", function (event) {
+        if (card._raf) return;
+        card._raf = requestAnimationFrame(function () {
+          card._raf = 0;
+          var rect = card.getBoundingClientRect();
+          card.style.setProperty("--mx", (event.clientX - rect.left) + "px");
+          card.style.setProperty("--my", (event.clientY - rect.top) + "px");
+        });
+      });
+    });
+  }
+
+  var topbar = document.getElementById("topbar");
+  var progress = document.getElementById("progress");
+
+  function onScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (topbar) topbar.classList.toggle("scrolled", y > 12);
+
+    if (progress) {
+      var total = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = (total > 0 ? (y / total) * 100 : 0) + "%";
+    }
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  onScroll();
+
+  var counterNs = "nushnieprogrammi";
+  var todayEl = document.getElementById("visitsToday");
+  var totalEl = document.getElementById("visitsTotal");
+  var api = "https://abacus.jasoncameron.dev";
+  var now = new Date();
+  var dayKey = now.getFullYear() + "-" +
+    ("0" + (now.getMonth() + 1)).slice(-2) + "-" +
+    ("0" + now.getDate()).slice(-2);
+
+  var alreadyCounted = false;
+  try { alreadyCounted = sessionStorage.getItem("np_counted") === "1"; } catch (e) {}
+
+  function writeCount(el, value) {
+    if (!el) return;
+    if (typeof value !== "number" || isNaN(value)) {
+      el.textContent = "—";
+      return;
+    }
+    el.textContent = new Intl.NumberFormat("ru-RU").format(value);
+  }
+
+  function counterRequest(path) {
+    var options = { cache: "no-store" };
+    var timer = null;
+
+    if (typeof AbortController !== "undefined") {
+      var controller = new AbortController();
+      options.signal = controller.signal;
+      timer = setTimeout(function () { controller.abort(); }, 4000);
+    }
+
+    return fetch(api + path, options)
+      .then(function (response) {
+        if (timer) clearTimeout(timer);
+        if (!response.ok) throw new Error("counter");
+        return response.json();
+      });
+  }
+
+  function loadCounters() {
+    var actionToday = alreadyCounted ? "/get/" : "/hit/";
+    var actionTotal = alreadyCounted ? "/get/" : "/hit/";
+
+    counterRequest(actionToday + counterNs + "/day-" + dayKey)
+      .then(function (data) { writeCount(todayEl, data ? data.value : 0); })
+      .catch(function () { writeCount(todayEl, NaN); });
+
+    counterRequest(actionTotal + counterNs + "/total")
+      .then(function (data) { writeCount(totalEl, data ? data.value : 0); })
+      .catch(function () { writeCount(totalEl, NaN); });
+
+    try { sessionStorage.setItem("np_counted", "1"); } catch (e) {}
+  }
+
+  if (todayEl || totalEl) loadCounters();
+})();
