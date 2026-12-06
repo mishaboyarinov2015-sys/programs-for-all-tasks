@@ -184,6 +184,7 @@
     { n: "qView", d: "Минималистичный просмотрщик фото без лишнего интерфейса.", s: "23,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "qview", fmt: "exe", pth: "/qView_7.1_User_X64_inno_en-US.exe" }
   ];
 
+  var RELEASE = "https://github.com/programs-for-all-tasks/programs-for-all-tasks/releases/download/v-cloud/";
   var COLORS = ["blue", "amber", "violet", "teal", "cyan", "pink"];
   var ICON = '<svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="10" y="14" width="44" height="36" rx="5" stroke="currentColor" stroke-width="2.4"/><path d="M10 24h44" stroke="currentColor" stroke-width="2.4"/><path d="M20 36h10M20 42h6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="44" cy="39" r="5" stroke="currentColor" stroke-width="2.4"/></svg>';
 
@@ -198,7 +199,7 @@
     var art = COLORS[i % COLORS.length];
     var slug = c.sl ? c.sl : (c.f ? c.f.replace(/\.[^.]+$/, "") : c.n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""));
     var link = c.c
-      ? '<a class="btn" href="' + esc(c.c) + '" target="_blank" rel="noopener" data-cloud="yandex" data-dl="' + esc(c.pth || "") + '">' + '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Скачать с Яндекс.Диска</a>'
+      ? '<a class="btn" href="' + esc(RELEASE + encodeURIComponent(String(c.pth || "").replace(/^\//, ""))) + '" target="_blank" rel="noopener" data-cloud="file">' + '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Скачать с Яндекс.Диска</a>'
       : c.f
       ? '<a class="btn" href="' + esc(c.f === "multitool-desktop.exe" ? "https://programs-for-all-tasks.netlify.app/downloads/multitool-desktop.exe" : "downloads/" + c.f) + '" download>' + '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Скачать</a>'
       : '<a class="btn" href="' + esc(c.u) + '" target="_blank" rel="noopener">' + '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6M20 4 11 13M8 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Официальный сайт</a>';

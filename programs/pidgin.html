@@ -51,34 +51,9 @@ a{color:#14428f}
 <tr><td>Размер</td><td>30,9 МБ</td></tr>
 <tr><td>Файл</td><td>Pidgin_2.14.14_Machine_X86_nullsoft_en-US.exe</td></tr>
 </table>
-<a class="btn" id="dlBtn" href="https://disk.yandex.ru/d/OtRUyqVAQEPKBw" target="_blank" rel="noopener" data-dl="/Pidgin_2.14.14_Machine_X86_nullsoft_en-US.exe">Скачать с Яндекс.Диска</a>
-<p class="note">По кнопке скачивается именно этот файл. Если браузер не начал загрузку, откроется облачная папка — файл в ней называется «Pidgin_2.14.14_Machine_X86_nullsoft_en-US.exe». Перед запуском проверьте установщик антивирусом; при предупреждении SmartScreen выберите «Подробнее» → «Выполнить в любом случае».</p>
+<a class="btn" id="dlBtn" href="https://github.com/programs-for-all-tasks/programs-for-all-tasks/releases/download/v-cloud/Pidgin_2.14.14_Machine_X86_nullsoft_en-US.exe" target="_blank" rel="noopener">Скачать файл</a>
+<p class="note">Файл больше лимита GitHub Pages, поэтому он выложен в раздел релизов и скачивается напрямую. Перед запуском проверьте установщик антивирусом; при предупреждении SmartScreen выберите «Подробнее» → «Выполнить в любом случае».</p>
 <p><a href="../">← Вернуться к списку программ</a></p>
 </div>
-<script>
-(function () {
-  var btn = document.getElementById("dlBtn");
-  if (!btn) return;
-  btn.addEventListener("click", function (event) {
-    if (!window.fetch) return;
-    event.preventDefault();
-    var original = btn.textContent;
-    btn.textContent = "Готовим ссылку…";
-    var api = "https://cloud-api.yandex.net/v1/disk/public/resources/download?public_key=" +
-      encodeURIComponent("https://disk.yandex.ru/d/OtRUyqVAQEPKBw") + "&path=" + encodeURIComponent(btn.getAttribute("data-dl"));
-    fetch(api, { cache: "no-store" })
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        if (data && data.href) { window.location.href = data.href; }
-        else { window.open(btn.getAttribute("href"), "_blank"); }
-        btn.textContent = original;
-      })
-      .catch(function () {
-        window.open(btn.getAttribute("href"), "_blank");
-        btn.textContent = original;
-      });
-  });
-})();
-</script>
 </body>
 </html>
