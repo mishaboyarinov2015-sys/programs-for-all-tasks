@@ -301,7 +301,20 @@
     el.textContent = new Intl.NumberFormat("ru-RU").format(num);
   }
 
-  function counterRequest(path, attempt) {
+  var COUNTER_SOURCES = [
+    { base: "https://abacus.jasoncameron.dev", mode: "abacus" },
+    { base: "https://pfa-counter.mishaboyarinov2015.workers.dev", mode: "worker" }
+  ];
+  var COUNTER_NS = "nushnieprogrammi-site";
+
+  function counterUrl(source, action, key) {
+    if (source.mode === "abacus") {
+      return source.base + "/" + action + "/" + COUNTER_NS + "/" + encodeURIComponent(key);
+    }
+    return source.base + "/" + action + "?k=" + encodeURIComponent(key);
+  }
+
+  function fetchCounter(source, action, key, attempt) {
     attempt = attempt || 1;
     var options = { cache: "no-store" };
     var timer = null;
@@ -312,7 +325,7 @@
       timer = setTimeout(function () { controller.abort(); }, 5000);
     }
 
-    return fetch(api + path, options)
+    return fetch(counterUrl(source, action, key), options)
       .then(function (response) {
         if (timer) clearTimeout(timer);
         if (!response.ok) throw new Error("counter");
@@ -320,10 +333,18 @@
       })
       .catch(function (error) {
         if (timer) clearTimeout(timer);
-        if (attempt >= 3) throw error;
-        return new Promise(function (resolve) { setTimeout(resolve, attempt * 700); })
-          .then(function () { return counterRequest(path, attempt + 1); });
+        if (attempt >= 2) throw error;
+        return new Promise(function (resolve) { setTimeout(resolve, 600); })
+          .then(function () { return fetchCounter(source, action, key, attempt + 1); });
       });
+  }
+
+  function counterRequest(action, key, index) {
+    index = index || 0;
+    if (index >= COUNTER_SOURCES.length) return Promise.reject(new Error("counter"));
+    return fetchCounter(COUNTER_SOURCES[index], action, key).catch(function () {
+      return counterRequest(action, key, index + 1);
+    });
   }
 
   function loadCounters() {
@@ -335,7 +356,7 @@
     paintCount(todayEl, todayKey);
     paintCount(totalEl, "total");
 
-    counterRequest(action + encodeURIComponent(todayKey))
+    counterRequest(hit ? "hit" : "get", todayKey)
       .then(function (data) {
         var v = data && typeof data.value === "number" ? data.value : undefined;
         if (v !== undefined) {
@@ -346,7 +367,7 @@
       })
       .catch(function () { paintCount(todayEl, todayKey); });
 
-    counterRequest(action + "total")
+    counterRequest(hit ? "hit" : "get", "total")
       .then(function (data) {
         var v = data && typeof data.value === "number" ? data.value : undefined;
         if (v !== undefined) {
@@ -364,4 +385,5 @@
 
   if (todayEl || totalEl) loadCounters();
 })();
+
 
