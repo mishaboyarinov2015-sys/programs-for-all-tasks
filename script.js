@@ -1,4 +1,4 @@
-(function () {
+﻿(function () {
   var root = document.documentElement;
   var toggle = document.getElementById("themeToggle");
   var STORAGE_KEY = "nushnieprogrammi-theme";
@@ -189,14 +189,22 @@
   window.addEventListener("resize", onScroll);
   onScroll();
 
-  var counterNs = "nushnieprogrammi";
   var todayEl = document.getElementById("visitsToday");
   var totalEl = document.getElementById("visitsTotal");
-  var api = "https://abacus.jasoncameron.dev";
+  var api = "https://pfa-counter.mishaboyarinov2015.workers.dev";
   var now = new Date();
   var dayKey = now.getFullYear() + "-" +
     ("0" + (now.getMonth() + 1)).slice(-2) + "-" +
     ("0" + now.getDate()).slice(-2);
+
+  try {
+    if (new URLSearchParams(location.search).get("owner") === "1") {
+      localStorage.setItem("pfa_owner", "1");
+    }
+  } catch (e) {}
+
+  var owner = false;
+  try { owner = localStorage.getItem("pfa_owner") === "1"; } catch (e) {}
 
   var alreadyCounted = false;
   try { alreadyCounted = sessionStorage.getItem("np_counted") === "1"; } catch (e) {}
@@ -229,18 +237,20 @@
   }
 
   function loadCounters() {
-    var actionToday = alreadyCounted ? "/get/" : "/hit/";
-    var actionTotal = alreadyCounted ? "/get/" : "/hit/";
+    var hit = !owner && !alreadyCounted;
+    var action = hit ? "/hit?k=" : "/get?k=";
 
-    counterRequest(actionToday + counterNs + "/day-" + dayKey)
+    counterRequest(action + encodeURIComponent("day-" + dayKey))
       .then(function (data) { writeCount(todayEl, data ? data.value : 0); })
       .catch(function () { writeCount(todayEl, NaN); });
 
-    counterRequest(actionTotal + counterNs + "/total")
+    counterRequest(action + "total")
       .then(function (data) { writeCount(totalEl, data ? data.value : 0); })
       .catch(function () { writeCount(totalEl, NaN); });
 
-    try { sessionStorage.setItem("np_counted", "1"); } catch (e) {}
+    if (hit) {
+      try { sessionStorage.setItem("np_counted", "1"); } catch (e) {}
+    }
   }
 
   if (todayEl || totalEl) loadCounters();
