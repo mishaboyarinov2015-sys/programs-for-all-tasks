@@ -108,7 +108,37 @@
     { n: "TightVNC", d: "Лёгкий VNC для удалённого рабочего стола.", s: "1,9 МБ", f: "tightvnc.zip" },
     { n: "WireGuard", d: "Современный VPN-клиент.", s: "2,8 МБ", f: "wireguard.zip" },
     { n: "Wise Program Uninstaller", d: "Удаление программ и остатков.", s: "10,6 МБ", f: "wise-program-uninstaller.exe" },
-    { n: "Yarn", d: "Пакетный менеджер для JavaScript.", s: "1,3 МБ", f: "yarn.zip" }
+    { n: "Yarn", d: "Пакетный менеджер для JavaScript.", s: "1,3 МБ", f: "yarn.zip" },
+    { n: "Google Cloud CLI", d: "Консольный инструмент Google Cloud: Compute, Storage и Kubernetes.", s: "0,3 МБ", f: "gcloud-sdk.exe" },
+    { n: "hyperfine", d: "Замер скорости команд в консоли с прогретым кэшем.", s: "0,6 МБ", f: "hyperfine.zip" },
+    { n: "RAMMap", d: "Карта физической памяти Windows от Sysinternals.", s: "0,7 МБ", f: "rammap.zip" },
+    { n: "Handle", d: "Показывает, какой процесс держит файл или папку.", s: "0,7 МБ", f: "handle.zip" },
+    { n: "Nilesoft Shell", d: "Настройка контекстного меню Проводника Windows.", s: "0,8 МБ", f: "nilesoft-shell.zip" },
+    { n: "iPerf3", d: "Измерение пропускной способности сети между устройствами.", s: "1,2 МБ", f: "iperf3.zip" },
+    { n: "MilkyTracker", d: "Трекер для создания музыки в форматах MOD и XM.", s: "1,3 МБ", f: "milkytracker.zip" },
+    { n: "WinFsp", d: "Файловая система в пользовательском режиме для Windows.", s: "1,4 МБ", f: "winfsp.zip" },
+    { n: "fd", d: "Быстрый поиск файлов из консоли с простым синтаксисом.", s: "1,5 МБ", f: "fd.zip" },
+    { n: "ripgrep", d: "Молниеносный поиск по тексту в файлах.", s: "1,7 МБ", f: "ripgrep.zip" },
+    { n: "fzf", d: "Нечёткий поиск в консоли: файлы, история, команды.", s: "2 МБ", f: "fzf.zip" },
+    { n: "MultiPar", d: "Защита файлов от повреждений через контрольные суммы PAR2.", s: "2,3 МБ", f: "multipar.exe" },
+    { n: "Sysmon", d: "Мониторинг процессов, сети и изменений системы.", s: "2,8 МБ", f: "sysmon.zip" },
+    { n: "bat", d: "Просмотр файлов в консоли с подсветкой синтаксиса.", s: "3,5 МБ", f: "bat.zip" },
+    { n: "Windows Firewall Control", d: "Управление брандмауэром Windows в пару кликов.", s: "3,5 МБ", f: "windows-firewall-control.exe" },
+    { n: "HWMonitor", d: "Температуры, вольтажи и обороты вентиляторов.", s: "3,5 МБ", f: "hwmonitor.exe" },
+    { n: "JPEGView", d: "Быстрый просмотрщик изображений с минимальным интерфейсом.", s: "4,2 МБ", f: "jpegview.zip" },
+    { n: "micro", d: "Консольный текстовый редактор с привычными клавишами.", s: "4,9 МБ", f: "micro.zip" },
+    { n: "TagScanner", d: "Редактирование тегов и обложек в аудиофайлах.", s: "5 МБ", f: "tagscanner.exe" },
+    { n: "delta", d: "Просмотр diff с подсветкой в консоли.", s: "5,2 МБ", f: "delta.zip" },
+    { n: "lazygit", d: "Git в консоли: коммиты, ветки и конфликты без заучивания команд.", s: "7,4 МБ", f: "lazygit.zip" },
+    { n: "VMMap", d: "Карта виртуальной памяти процесса от Sysinternals.", s: "7,6 МБ", f: "vmmap.zip" },
+    { n: "Honeyview", d: "Лёгкий просмотрщик изображений и комиксов.", s: "7,7 МБ", f: "honeyview.exe" },
+    { n: "Eraser", d: "Безвозвратное удаление файлов с диска.", s: "8,5 МБ", f: "eraser.exe" },
+    { n: "ReNamer", d: "Массовое переименование файлов по правилам.", s: "8,5 МБ", f: "renamer.exe" },
+    { n: "SolveSpace", d: "Параметрический CAD для чертежей и 3D-деталей.", s: "9,1 МБ", f: "solvespace.exe" },
+    { n: "Vim", d: "Классический консольный редактор текста.", s: "11,8 МБ", f: "vim.exe" },
+    { n: "Hamachi", d: "Частная сеть между компьютерами через интернет.", s: "12,2 МБ", f: "hamachi.zip" },
+    { n: "GitHub CLI", d: "Управление GitHub из консоли: PR, issues и релизы.", s: "14,5 МБ", f: "github-cli.zip" },
+    { n: "Smart Defrag", d: "Дефрагментация и оптимизация диска.", s: "15,9 МБ", f: "smart-defrag.exe" }
   ];
 
   var COLORS = ["blue", "amber", "violet", "teal", "cyan", "pink"];
@@ -132,7 +162,7 @@
       '<div class="card-body">' +
         '<div class="card-head"><h3>' + esc(c.n) + '</h3><span class="badge">Windows</span></div>' +
         '<p class="desc">' + esc(c.d) + '</p>' +
-        '<div class="meta"><span>' + (c.f ? c.f.split(".").pop() : "сайт") + '</span><span>' + esc(c.s) + '</span><span>05.12.2026</span></div>' +
+        '<div class="meta"><span>' + (c.f ? c.f.split(".").pop() : "сайт") + '</span><span>' + esc(c.s) + '</span><span>06.12.2026</span></div>' +
         link +
       '</div></article>';
   }).join("");
@@ -181,4 +211,6 @@
     art.appendChild(shot);
   });
 })();
+
+
 
