@@ -383,6 +383,34 @@
     }
   }
 
+  var CLOUD_KEY = "https://disk.yandex.ru/d/OtRUyqVAQEPKBw";
+
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest("[data-dl]") : null;
+    if (!link || !window.fetch) return;
+    event.preventDefault();
+    var href = link.getAttribute("href");
+    var label = link.querySelector(".btn-text") || link;
+    var original = label.textContent;
+    label.textContent = "Готовим ссылку…";
+    var api = "https://cloud-api.yandex.net/v1/disk/public/resources/download?public_key=" +
+      encodeURIComponent(CLOUD_KEY) + "&path=" + encodeURIComponent(link.getAttribute("data-dl"));
+    fetch(api, { cache: "no-store" })
+      .then(function (response) { return response.json(); })
+      .then(function (data) {
+        if (data && data.href) {
+          window.location.href = data.href;
+        } else {
+          window.open(href, "_blank");
+        }
+        label.textContent = original;
+      })
+      .catch(function () {
+        window.open(href, "_blank");
+        label.textContent = original;
+      });
+  });
+
   if (todayEl || totalEl) loadCounters();
 })();
 
