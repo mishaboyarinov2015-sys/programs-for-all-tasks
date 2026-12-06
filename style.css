@@ -1101,3 +1101,6 @@ body.modal-open { overflow: hidden; }
 }
 .search-clear:hover { color: var(--text); background: rgba(127, 127, 127, .18); }
 
+
+[hidden] { display: none !important; }
+
