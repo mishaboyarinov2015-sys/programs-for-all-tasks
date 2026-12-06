@@ -1458,3 +1458,15 @@ html[data-style="old"] .alpha button.is-on { background: #14428f; border-color: 
 html[data-style="old"] .alpha-book { display: none; }
 html[data-style="old"] .alpha-sep span { color: #14428f; font-weight: 700; }
 html[data-style="old"] .alpha-sep::after { background: #9aa0a6; }
+
+.new-block{margin:0 0 34px}
+.new-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 0 14px}
+.new-head h2{font-size:22px;font-weight:700;margin:0}
+.new-head a{font-size:14px;color:var(--accent);text-decoration:none}
+.new-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.new-item{display:block;padding:14px 16px;border:1px solid var(--border);border-radius:12px;background:var(--surface);text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
+.new-item:hover{border-color:var(--accent);transform:translateY(-1px)}
+.new-item b{display:block;font-size:15px;margin:0 0 4px}
+.new-item span{display:block;font-size:13px;color:var(--muted);line-height:1.45}
+html[data-style="old"] .new-item{background:#fff;border:1px solid #6b7076;border-radius:0}
+html[data-style="old"] .new-item:hover{border-color:#14428f;transform:none}

@@ -1,24 +1,34 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/7-zip.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/advanced-ip-scanner.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/advanced-systemcare.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/alacritty.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/angry-ip-scanner.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/anytxt-searcher.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/aria2.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/autoclicker.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/autohotkey.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/autoruns.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/aws-cli.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/axcrypt.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/azure-cli.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/balenaetcher.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/bat.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/bcuninstaller.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/beekeeper-studio.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/bleachbit.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/bluestacks-installer.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/brave.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/bun.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/bypassing-roblox-window-size.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/caddy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/charles-proxy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/chocolatey.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/clamwin.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/code-blocks.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/copyq.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/counter-strike-1-6.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/cpuid-cpu-z.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -48,11 +58,15 @@
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/fd.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/flameshot.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/flow-launcher.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/focuswriter.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/foobar2000.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/freecommander-xe.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/fzf.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/gcloud-sdk.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/git-extensions.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/github-cli.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/gitkraken.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/google-chrome.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/graphviz.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/greenshot.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/hamachi.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -65,46 +79,68 @@
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/hyperfine.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/iperf3.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/irfanview.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/jellyfin-media-player.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/jpegview.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/jq.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/julia.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/keepass-1-43.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/keepass-2-62.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/keepassrdp.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/latencymon.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/launchy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/lazygit.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/lens.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/librehardwaremonitor.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/librewolf.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/listary.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/lively-wallpaper.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/lmms.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mediainfo.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/meld.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/micro.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/milkytracker.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/miniconda.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/minikube.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/minitool-partition-wizard.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mitmproxy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mobaxterm.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mozilla-firefox.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mp3tag.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mpc-be.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mremoteng.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/multipar.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/multiple-roblox-instances.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/multitool-desktop.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mypaint.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/nanazip.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/natron.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/neovim.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/nilesoft-shell.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/nomacs.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/notepad-plus-plus.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/notepad3.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/nvcleanstall.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/obs-studio.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/open-shell.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/openmpt.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/openvpn.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/opera.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/orcaslicer.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pandoc.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/peazip.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pidgin.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pinta.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/podman-desktop.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/powertoys.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/prime95.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/process-explorer.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/process-monitor.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/progress-telerik-fiddler-classic.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pulumi.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/putty.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/python-manager.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/qbittorrent.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/qview.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/rainmeter.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/rammap.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/rclone.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -119,13 +155,16 @@
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/rufus.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/rustup.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/sharpkeys.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/simplenote.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/smart-defrag.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/smartmontools.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/solvespace.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/spacesniffer.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/speccy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/standard-notes.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/sumatrapdf.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/syncthing.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/synfig-studio.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/sysmon.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/tagscanner.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/tcpview.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -139,6 +178,7 @@
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/ventoy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/vim.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/visual-c-runtime.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/vivaldi.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/vlc-media-player.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/vmmap.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/vozduhan-prank.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -153,53 +193,14 @@
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/winrar.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/winscp.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wireguard.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wise-care-365.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wise-disk-cleaner.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wise-program-uninstaller.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wise-registry-cleaner.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wox.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/yarn.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/aws-cli.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/anytxt-searcher.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/beekeeper-studio.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/brave.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/bun.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/charles-proxy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/clamwin.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/code-blocks.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/focuswriter.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/git-extensions.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/gitkraken.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/google-chrome.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/jellyfin-media-player.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/julia.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/minikube.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/lens.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/librewolf.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/lively-wallpaper.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/azure-cli.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/miniconda.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mozilla-firefox.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mypaint.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/natron.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/openmpt.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/opera.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/orcaslicer.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pandoc.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pidgin.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pinta.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/podman-desktop.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/pulumi.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/simplenote.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/standard-notes.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/synfig-studio.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/vivaldi.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wise-care-365.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/wps-office.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/xmedia-recode.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/yarn.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/zettlr.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/zoomin.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/mitmproxy.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/nomacs.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/qview.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://programs-for-all-tasks.github.io/programs-for-all-tasks/programs/lmms.html</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
