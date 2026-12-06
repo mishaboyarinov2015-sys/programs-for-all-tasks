@@ -1359,3 +1359,102 @@ html[data-style="old"] .settings-btn { display: inline-flex; }
 .settings-option b { font-weight: 700; }
 .settings-option span { color: var(--muted); font-size: 13px; }
 .settings-option:has(input:checked) { border-color: var(--accent); }
+
+/* ---------- alphabet index ---------- */
+
+.alpha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 26px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  position: sticky;
+  top: 76px;
+  z-index: 20;
+  backdrop-filter: blur(10px);
+}
+
+.alpha button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease;
+}
+
+.alpha button i {
+  font-style: normal;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--muted);
+  opacity: .8;
+}
+
+.alpha button:hover { background: var(--hover, rgba(127,127,127,.12)); }
+
+.alpha button.is-on {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.alpha button.is-on i { color: #fff; opacity: .8; }
+
+.alpha-all { margin-right: 6px; padding-right: 11px !important; }
+
+.alpha-sep {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0 -2px;
+  scroll-margin-top: 130px;
+}
+.alpha-sep::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.alpha-sep span {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: .02em;
+  color: var(--accent);
+  line-height: 1;
+}
+
+@media (max-width: 720px) {
+  .alpha { top: 62px; padding: 8px; gap: 2px; }
+  .alpha button { height: 28px; padding: 0 7px; font-size: 13px; }
+  .alpha button i { display: none; }
+}
+
+html[data-style="old"] .alpha {
+  background: #fff;
+  border: 1px solid #6b7076;
+  border-radius: 0;
+  top: 70px;
+}
+html[data-style="old"] .alpha button {
+  border: 1px solid #9aa0a6;
+  border-radius: 0;
+  background: #f3f4f5;
+  font-size: 13px;
+  height: 26px;
+}
+html[data-style="old"] .alpha button.is-on { background: #14428f; border-color: #14428f; color: #fff; }
+html[data-style="old"] .alpha-book { display: none; }
+html[data-style="old"] .alpha-sep span { color: #14428f; font-weight: 700; }
+html[data-style="old"] .alpha-sep::after { background: #9aa0a6; }
