@@ -275,23 +275,41 @@
   var alreadyCounted = false;
   try { alreadyCounted = sessionStorage.getItem("np_counted") === "1"; } catch (e) {}
 
-  function writeCount(el, value) {
-    if (!el) return;
-    if (typeof value !== "number" || isNaN(value)) {
-      el.textContent = "—";
-      return;
-    }
-    el.textContent = new Intl.NumberFormat("ru-RU").format(value);
+  var CACHE_KEY = "pfa_counts";
+
+  function readCache() {
+    try { return JSON.parse(localStorage.getItem(CACHE_KEY) || "{}") || {}; } catch (e) { return {}; }
   }
 
-  function counterRequest(path) {
+  function saveCache(key, value) {
+    try {
+      var data = readCache();
+      data[key] = value;
+      localStorage.setItem(CACHE_KEY, JSON.stringify(data));
+    } catch (e) {}
+  }
+
+  var countsCache = readCache();
+
+  function paintCount(el, key, value) {
+    if (!el) return;
+    var num = typeof value === "number" && !isNaN(value) ? value : countsCache[key];
+    if (typeof num !== "number" || isNaN(num)) {
+      el.textContent = "0";
+      return;
+    }
+    el.textContent = new Intl.NumberFormat("ru-RU").format(num);
+  }
+
+  function counterRequest(path, attempt) {
+    attempt = attempt || 1;
     var options = { cache: "no-store" };
     var timer = null;
 
     if (typeof AbortController !== "undefined") {
       var controller = new AbortController();
       options.signal = controller.signal;
-      timer = setTimeout(function () { controller.abort(); }, 4000);
+      timer = setTimeout(function () { controller.abort(); }, 5000);
     }
 
     return fetch(api + path, options)
@@ -299,20 +317,45 @@
         if (timer) clearTimeout(timer);
         if (!response.ok) throw new Error("counter");
         return response.json();
+      })
+      .catch(function (error) {
+        if (timer) clearTimeout(timer);
+        if (attempt >= 3) throw error;
+        return new Promise(function (resolve) { setTimeout(resolve, attempt * 700); })
+          .then(function () { return counterRequest(path, attempt + 1); });
       });
   }
 
   function loadCounters() {
     var hit = !owner && !alreadyCounted;
     var action = hit ? "/hit?k=" : "/get?k=";
+    var todayKey = "day-" + dayKey;
+    var patch;
 
-    counterRequest(action + encodeURIComponent("day-" + dayKey))
-      .then(function (data) { writeCount(todayEl, data ? data.value : 0); })
-      .catch(function () { writeCount(todayEl, NaN); });
+    paintCount(todayEl, todayKey);
+    paintCount(totalEl, "total");
+
+    counterRequest(action + encodeURIComponent(todayKey))
+      .then(function (data) {
+        var v = data && typeof data.value === "number" ? data.value : undefined;
+        if (v !== undefined) {
+          countsCache[todayKey] = v;
+          saveCache(todayKey, v);
+        }
+        paintCount(todayEl, todayKey, v);
+      })
+      .catch(function () { paintCount(todayEl, todayKey); });
 
     counterRequest(action + "total")
-      .then(function (data) { writeCount(totalEl, data ? data.value : 0); })
-      .catch(function () { writeCount(totalEl, NaN); });
+      .then(function (data) {
+        var v = data && typeof data.value === "number" ? data.value : undefined;
+        if (v !== undefined) {
+          countsCache.total = v;
+          saveCache("total", v);
+        }
+        paintCount(totalEl, "total", v);
+      })
+      .catch(function () { paintCount(totalEl, "total"); });
 
     if (hit) {
       try { sessionStorage.setItem("np_counted", "1"); } catch (e) {}
@@ -321,3 +364,4 @@
 
   if (todayEl || totalEl) loadCounters();
 })();
+
