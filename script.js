@@ -1,7 +1,13 @@
 ﻿(function () {
   var root = document.documentElement;
   var toggle = document.getElementById("themeToggle");
+  var settingsBtn = document.getElementById("settingsBtn");
+  var settingsModal = document.getElementById("settingsModal");
+  var themeGroup = document.getElementById("themeGroup");
+  var styleRadios = document.querySelectorAll('input[name="uiStyle"]');
+  var themeRadios = document.querySelectorAll('input[name="uiTheme"]');
   var STORAGE_KEY = "nushnieprogrammi-theme";
+  var STYLE_KEY = "pfa_style";
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
@@ -9,11 +15,51 @@
       toggle.setAttribute("aria-label", theme === "dark" ? "Включить светлую тему" : "Включить тёмную тему");
       toggle.setAttribute("title", theme === "dark" ? "Светлая тема" : "Тёмная тема");
     }
+    Array.prototype.forEach.call(themeRadios, function (radio) {
+      radio.checked = radio.value === theme;
+    });
   }
 
-  var saved = null;
-  try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
-  applyTheme(saved === "light" || saved === "dark" ? saved : "dark");
+  function applyStyle(style) {
+    root.setAttribute("data-style", style);
+    Array.prototype.forEach.call(styleRadios, function (radio) {
+      radio.checked = radio.value === style;
+    });
+    if (themeGroup) themeGroup.hidden = style === "old";
+    if (style === "old") applyTheme("light");
+  }
+
+  var savedStyle = "old";
+  var savedTheme = "light";
+  try {
+    savedStyle = localStorage.getItem(STYLE_KEY) || "old";
+    savedTheme = localStorage.getItem(STORAGE_KEY) || "light";
+  } catch (e) {}
+
+  applyStyle(savedStyle === "new" ? "new" : "old");
+  applyTheme(savedTheme === "dark" && savedStyle !== "old" ? "dark" : "light");
+
+  if (settingsBtn && settingsModal) {
+    settingsBtn.addEventListener("click", function () {
+      settingsModal.hidden = false;
+      document.body.classList.add("modal-open");
+    });
+  }
+
+  Array.prototype.forEach.call(styleRadios, function (radio) {
+    radio.addEventListener("change", function () {
+      var style = radio.value;
+      applyStyle(style);
+      try { localStorage.setItem(STYLE_KEY, style); } catch (e) {}
+    });
+  });
+
+  Array.prototype.forEach.call(themeRadios, function (radio) {
+    radio.addEventListener("change", function () {
+      applyTheme(radio.value);
+      try { localStorage.setItem(STORAGE_KEY, radio.value); } catch (e) {}
+    });
+  });
 
   if (toggle) {
     toggle.addEventListener("click", function () {

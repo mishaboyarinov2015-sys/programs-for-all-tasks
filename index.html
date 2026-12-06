@@ -1,11 +1,11 @@
 ﻿<!doctype html>
-<html lang="ru" data-theme="dark">
+<html lang="ru" data-theme="light" data-style="old">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Programs for all tasks — нужные программы для ПК</title>
 <meta name="description" content="Каталог программ для Windows: игры, эмуляторы, архиваторы, торрент-клиенты и утилиты. Скачивание без регистрации и рекламы.">
-<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="style.css?v=20">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c9cff'/%3E%3Cpath d='M9 11h14v10H9z' fill='none' stroke='%230b0e14' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M9 15h14' stroke='%230b0e14' stroke-width='2.2'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -29,6 +29,7 @@
 
   <div class="topbar-right">
     <span class="topbar-note">бесплатно · без регистрации</span>
+    <button class="settings-btn" id="settingsBtn" type="button">Настройки</button>
     <button class="auth-btn" id="authBtn" type="button">Войти</button>
     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему">
       <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.4 4.4l1.6 1.6M18 18l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.4 19.6 6 18M18 6l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
@@ -571,6 +572,24 @@
   </div>
 </div>
 
+<div class="modal" id="settingsModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <h3 id="settingsTitle">Настройки</h3>
+    <div class="settings-group">
+      <p>Интерфейс</p>
+      <label class="settings-option"><input type="radio" name="uiStyle" value="old" checked> <span><b>Классический</b> — светлый, без закруглений</span></label>
+      <label class="settings-option"><input type="radio" name="uiStyle" value="new"> <span><b>Современный</b> — с эффектами и тёмной темой</span></label>
+    </div>
+    <div class="settings-group" id="themeGroup">
+      <p>Тема</p>
+      <label class="settings-option"><input type="radio" name="uiTheme" value="light"> <span>Светлая</span></label>
+      <label class="settings-option"><input type="radio" name="uiTheme" value="dark"> <span>Тёмная</span></label>
+    </div>
+    <button class="btn" type="button" data-close>Готово</button>
+  </div>
+</div>
+
 <div class="modal" id="detailsModal" hidden>
   <div class="modal-backdrop" data-close></div>
   <div class="modal-card details-card" role="dialog" aria-modal="true" aria-labelledby="dTitle">
@@ -613,15 +632,17 @@
   </div>
 </div>
 
-<script src="script.js?v=19"></script>
-<script src="catalog.js?v=19"></script>
-<script src="desc-en.js?v=19"></script>
-<script src="desc-fr.js?v=19"></script>
-<script src="desc-de.js?v=19"></script>
-<script src="desc-es.js?v=19"></script>
-<script src="extras.js?v=19"></script>
+<script src="script.js?v=20"></script>
+<script src="catalog.js?v=20"></script>
+<script src="desc-en.js?v=20"></script>
+<script src="desc-fr.js?v=20"></script>
+<script src="desc-de.js?v=20"></script>
+<script src="desc-es.js?v=20"></script>
+<script src="extras.js?v=20"></script>
 </body>
 </html>
+
+
 
 
 
