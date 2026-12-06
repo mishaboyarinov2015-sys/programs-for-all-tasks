@@ -118,7 +118,7 @@
     card.dataset.slug = slug;
     var art = card.querySelector(".card-art");
     if (!art) return;
-    if (STUBS.indexOf(slug) !== -1) {
+    if (true) {
       makeStub(art);
       return;
     }
