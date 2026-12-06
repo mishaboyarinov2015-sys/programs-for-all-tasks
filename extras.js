@@ -65,7 +65,7 @@
             btn.replaceChild(label, node);
           }
         }
-        if (label) label.textContent = btn.hasAttribute("data-cloud") ? (d.cloud || "Скачать с Яндекс.Диска") : ((btn.getAttribute("href") || "").indexOf("downloads/") === 0 ? d.download : d.official);
+        if (label) label.textContent = ((btn.getAttribute("href") || "").indexOf("downloads/") === 0 ? d.download : d.official);
       }
     });
     if (langModal) {
