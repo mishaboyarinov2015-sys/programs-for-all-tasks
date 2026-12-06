@@ -24,26 +24,46 @@
   }
 
   var search = document.getElementById("search");
+  var searchClear = document.getElementById("searchClear");
   var empty = document.getElementById("empty");
 
   function normalize(value) {
     return (value || "").toLowerCase().replace(/ё/g, "е").trim();
   }
 
+  function filterCards() {
+    if (!search) return;
+    var query = normalize(search.value);
+    var visible = 0;
+    var all = document.querySelectorAll("#grid .card");
+
+    Array.prototype.forEach.call(all, function (card) {
+      var title = card.querySelector("h3");
+      var haystack = normalize(card.getAttribute("data-search") + " " + (title ? title.textContent : ""));
+      var match = query === "" || haystack.indexOf(query) !== -1;
+      card.hidden = !match;
+      if (match) visible++;
+    });
+
+    if (searchClear) searchClear.hidden = query === "";
+    if (empty) empty.hidden = visible !== 0;
+  }
+
   if (search) {
-    search.addEventListener("input", function () {
-      var query = normalize(search.value);
-      var visible = 0;
-      var all = document.querySelectorAll("#grid .card");
+    search.addEventListener("input", filterCards);
+    search.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        search.value = "";
+        filterCards();
+      }
+    });
+  }
 
-      Array.prototype.forEach.call(all, function (card) {
-        var haystack = normalize(card.getAttribute("data-search") + " " + card.textContent);
-        var match = query === "" || haystack.indexOf(query) !== -1;
-        card.hidden = !match;
-        if (match) visible++;
-      });
-
-      if (empty) empty.hidden = visible !== 0;
+  if (searchClear) {
+    searchClear.addEventListener("click", function () {
+      search.value = "";
+      filterCards();
+      search.focus();
     });
   }
 

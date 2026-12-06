@@ -361,7 +361,7 @@ html[data-theme="light"] .grad {
   gap: 9px;
   padding: 0 14px;
   height: 42px;
-  width: min(300px, 100%);
+  width: min(340px, 100%);
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -370,7 +370,7 @@ html[data-theme="light"] .grad {
 }
 
 .search:focus-within { border-color: var(--accent); }
-.search svg { width: 17px; height: 17px; flex: none; }
+.search svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
 
 .search input {
   width: 100%;
@@ -1086,4 +1086,18 @@ body.modal-open { overflow: hidden; }
   html { scroll-behavior: auto; }
 }
 
+
+
+.search-clear {
+  flex: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1;
+  padding: 4px 5px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.search-clear:hover { color: var(--text); background: rgba(127, 127, 127, .18); }
 
