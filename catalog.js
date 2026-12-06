@@ -138,7 +138,47 @@
     { n: "Vim", d: "Классический консольный редактор текста.", s: "11,8 МБ", f: "vim.exe" },
     { n: "Hamachi", d: "Частная сеть между компьютерами через интернет.", s: "12,2 МБ", f: "hamachi.zip" },
     { n: "GitHub CLI", d: "Управление GitHub из консоли: PR, issues и релизы.", s: "14,5 МБ", f: "github-cli.zip" },
-    { n: "Smart Defrag", d: "Дефрагментация и оптимизация диска.", s: "15,9 МБ", f: "smart-defrag.exe" }
+    { n: "Smart Defrag", d: "Дефрагментация и оптимизация диска.", s: "15,9 МБ", f: "smart-defrag.exe" },
+    { n: "AWS Command Line Interface", d: "Командная строка для управления сервисами Amazon Web Services из терминала.", s: "51,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "aws-cli", fmt: "zip" },
+    { n: "AnyTXT Searcher", d: "Мгновенный полнотекстовый поиск по содержимому документов на диске.", s: "57,3 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "anytxt-searcher", fmt: "exe" },
+    { n: "Beekeeper Studio", d: "Клиент для SQL-баз с удобным редактором запросов и таблицами.", s: "269,3 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "beekeeper-studio", fmt: "exe" },
+    { n: "Brave", d: "Браузер с блокировкой рекламы и трекеров по умолчанию.", s: "165,6 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "brave", fmt: "exe" },
+    { n: "Bun", d: "Быстрая среда выполнения JavaScript со встроенным пакетным менеджером.", s: "51,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "bun", fmt: "zip" },
+    { n: "Charles Proxy", d: "Перехват и разбор HTTP и HTTPS-трафика для отладки.", s: "78,8 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "charles-proxy", fmt: "zip" },
+    { n: "ClamWin Free Antivirus", d: "Бесплатный антивирус с открытым кодом и проверкой по расписанию.", s: "225,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "clamwin", fmt: "exe" },
+    { n: "Code::Blocks", d: "Лёгкая среда разработки на C и C++ с поддержкой разных компиляторов.", s: "49,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "code-blocks", fmt: "exe" },
+    { n: "FocusWriter", d: "Текстовый редактор на весь экран без отвлекающих панелей.", s: "52,7 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "focuswriter", fmt: "exe" },
+    { n: "Git Extensions", d: "Графический клиент Git для Windows с интеграцией в Проводник.", s: "24,3 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "git-extensions", fmt: "zip" },
+    { n: "GitKraken", d: "Визуальный клиент Git с графом истории и работой с GitHub.", s: "392,3 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "gitkraken", fmt: "exe" },
+    { n: "Google Chrome", d: "Браузер Google с синхронизацией и расширениями.", s: "160,5 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "google-chrome", fmt: "zip" },
+    { n: "Jellyfin Media Player", d: "Клиент для домашнего медиасервера Jellyfin.", s: "149,1 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "jellyfin-media-player", fmt: "exe" },
+    { n: "Julia", d: "Язык программирования для научных вычислений и анализа данных.", s: "162,8 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "julia", fmt: "exe" },
+    { n: "Minikube (Kubernetes)", d: "Локальный кластер Kubernetes в одну команду.", s: "51,8 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "minikube", fmt: "exe" },
+    { n: "Lens", d: "Среда управления кластерами Kubernetes с наглядным интерфейсом.", s: "235,1 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "lens", fmt: "exe" },
+    { n: "LibreWolf", d: "Приватный браузер на базе Firefox без телеметрии.", s: "168,2 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "librewolf", fmt: "exe" },
+    { n: "Lively Wallpaper", d: "Живые обои и видео на рабочем столе Windows.", s: "208 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "lively-wallpaper", fmt: "exe" },
+    { n: "Microsoft Azure CLI", d: "Командная строка для управления ресурсами Microsoft Azure.", s: "65,6 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "azure-cli", fmt: "zip" },
+    { n: "Miniconda", d: "Минимальная сборка Python с менеджером пакетов conda.", s: "155 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "miniconda", fmt: "exe" },
+    { n: "Mozilla Firefox", d: "Браузер Firefox с русским и английским интерфейсом.", s: "92 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "mozilla-firefox", fmt: "exe" },
+    { n: "MyPaint", d: "Рисование кистями для набросков и иллюстраций.", s: "37 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "mypaint", fmt: "exe" },
+    { n: "Natron", d: "Композитинг и моушн-графика с нодовым редактором.", s: "187,3 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "natron", fmt: "zip" },
+    { n: "OpenMPT", d: "Трекер для создания музыки из сэмплов.", s: "21 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "openmpt", fmt: "exe" },
+    { n: "Opera", d: "Браузер со встроенным VPN и блокировщиком рекламы.", s: "138,7 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "opera", fmt: "exe" },
+    { n: "OrcaSlicer", d: "Слайсер для 3D-печати с профилями популярных принтеров.", s: "152 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "orcaslicer", fmt: "exe" },
+    { n: "Pandoc", d: "Конвертация документов между десятками текстовых форматов.", s: "40,4 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "pandoc", fmt: "zip" },
+    { n: "Pidgin", d: "Мультипротокольный мессенджер для XMPP, IRC и других сетей.", s: "30,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "pidgin", fmt: "exe" },
+    { n: "Pinta", d: "Простой редактор изображений для быстрых правок и рисунков.", s: "57,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "pinta", fmt: "exe" },
+    { n: "Podman Desktop", d: "Контейнеры и Kubernetes на рабочем столе без Docker Desktop.", s: "158,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "podman-desktop", fmt: "exe" },
+    { n: "Pulumi", d: "Инфраструктура как код на привычных языках программирования.", s: "97,1 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "pulumi", fmt: "zip" },
+    { n: "Simplenote", d: "Простые заметки с синхронизацией между устройствами.", s: "103 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "simplenote", fmt: "exe" },
+    { n: "Standard Notes", d: "Заметки с шифрованием данных на устройстве.", s: "117,6 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "standard-notes", fmt: "exe" },
+    { n: "Synfig Studio", d: "2D-анимация с векторной графикой и готовыми шаблонами.", s: "106,2 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "synfig-studio", fmt: "exe" },
+    { n: "Vivaldi", d: "Настраиваемый браузер с боковой панелью и стеком вкладок.", s: "152,8 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "vivaldi", fmt: "exe" },
+    { n: "Wise Care 365", d: "Очистка и ускорение Windows в одном окне.", s: "16,6 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "wise-care-365", fmt: "exe" },
+    { n: "WPS Office", d: "Офисный пакет, совместимый с форматами Microsoft Office.", s: "254,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "wps-office", fmt: "exe" },
+    { n: "XMedia Recode", d: "Конвертер видео и аудио с пресетами для устройств.", s: "22,6 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "xmedia-recode", fmt: "exe" },
+    { n: "Zettlr", d: "Редактор Markdown для научных статей и заметок.", s: "158,5 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "zettlr", fmt: "exe" },
+    { n: "ZoomIt", d: "Зум и рисование на экране во время презентаций.", s: "242 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "zoomin", fmt: "zip" }
   ];
 
   var COLORS = ["blue", "amber", "violet", "teal", "cyan", "pink"];
@@ -153,8 +193,10 @@
 
   var html = ITEMS.map(function (c, i) {
     var art = COLORS[i % COLORS.length];
-    var slug = c.f ? c.f.replace(/\.[^.]+$/, "") : c.n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-    var link = c.f
+    var slug = c.sl ? c.sl : (c.f ? c.f.replace(/\.[^.]+$/, "") : c.n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""));
+    var link = c.c
+      ? '<a class="btn" href="' + esc(c.c) + '" target="_blank" rel="noopener" data-cloud="yandex">' + '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Скачать с Яндекс.Диска</a>'
+      : c.f
       ? '<a class="btn" href="' + esc(c.f === "multitool-desktop.exe" ? "https://programs-for-all-tasks.netlify.app/downloads/multitool-desktop.exe" : "downloads/" + c.f) + '" download>' + '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Скачать</a>'
       : '<a class="btn" href="' + esc(c.u) + '" target="_blank" rel="noopener">' + '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6M20 4 11 13M8 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Официальный сайт</a>';
     return '<article class="card" data-slug="' + esc(slug) + '" data-search="' + esc((c.n + " " + c.d).toLowerCase()) + '">' +
@@ -162,7 +204,7 @@
       '<div class="card-body">' +
         '<div class="card-head"><h3>' + esc(c.n) + '</h3><span class="badge">Windows</span></div>' +
         '<p class="desc">' + esc(c.d) + '</p>' +
-        '<div class="meta"><span>' + (c.f ? c.f.split(".").pop() : "сайт") + '</span><span>' + esc(c.s) + '</span><span>06.12.2026</span></div>' +
+        '<div class="meta"><span>' + (c.fmt || (c.f ? c.f.split(".").pop() : "сайт")) + '</span><span>' + esc(c.s) + '</span><span>06.12.2026</span></div>' +
         link +
       '</div></article>';
   }).join("");
