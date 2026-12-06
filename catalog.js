@@ -181,7 +181,8 @@
     { n: "ZoomIt", d: "Зум и рисование на экране во время презентаций.", s: "242 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "zoomin", fmt: "zip", pth: "/ZoomIt_12.31_X64_portable_en-US.zip" },
     { n: "mitmproxy", d: "Перехват и правка HTTPS-трафика через консоль и веб-интерфейс.", s: "56,2 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "mitmproxy", fmt: "exe", pth: "/mitmproxy_12.3.1_X64_exe_en-US.exe" },
     { n: "nomacs", d: "Быстрый просмотрщик изображений с простыми правками.", s: "44,8 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "nomacs", fmt: "zip", pth: "/nomacs.-.Image.Lounge_3.22.5_Machine_X64_wix_en-US.zip" },
-    { n: "qView", d: "Минималистичный просмотрщик фото без лишнего интерфейса.", s: "23,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "qview", fmt: "exe", pth: "/qView_7.1_User_X64_inno_en-US.exe" }
+    { n: "qView", d: "Минималистичный просмотрщик фото без лишнего интерфейса.", s: "23,9 МБ", c: "https://disk.yandex.ru/d/OtRUyqVAQEPKBw", sl: "qview", fmt: "exe", pth: "/qView_7.1_User_X64_inno_en-US.exe" },
+    { n: "LMMS", d: "Бесплатная студия для создания музыки: пианино-ролл, сэмплер и синтезаторы.", s: "35,1 МБ", f: "lmms.exe" }
   ];
 
   var RELEASE = "https://github.com/programs-for-all-tasks/programs-for-all-tasks/releases/download/v-cloud/";
