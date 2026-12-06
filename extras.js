@@ -1,6 +1,7 @@
 ﻿(function () {
   "use strict";
 
+  var WORKER = "https://pfa-counter.mishaboyarinov2015.workers.dev";
   var TOKEN_KEY = "pfa_token";
   var LOGIN_KEY = "pfa_login";
   var LANG_KEY = "pfa_lang";
@@ -309,7 +310,16 @@
       vtProgress.hidden = false;
       vtBar.style.width = "100%";
     }
-    api("vt?slug=" + encodeURIComponent(slug))
+    var hash = hashMap ? hashMap[currentSlug] : null;
+    if (!hash) {
+      finish();
+      vtStatus.textContent = "Для этого файла нет хеша — проверьте по кнопке ниже.";
+      return;
+    }
+    fetch(WORKER + "/vt?hash=" + hash, { cache: "no-store" })
+      .then(function (res) {
+        return res.json().then(function (data) { return { ok: res.ok, data: data }; });
+      })
       .then(function (r) {
         finish();
         if (!r.ok) {
@@ -465,4 +475,5 @@
     renderUser();
   }
 })();
+
 
